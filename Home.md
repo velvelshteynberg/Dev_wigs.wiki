@@ -1,32 +1,29 @@
+Wig styling and repair website
 
 This is a website for my wife’s wig styling and repairing business. There are a bunch of repairs and styling options that my wife offers. 
 
+User stories
 
-The models in this business are the 
-1-	Customer (first name, last name, email address, phone number)
-2-	Appointment (which repair/style, what time, which customer) (I don't want to let the customer choose the time because 1-I have no idea how to do 
-        it and 2- it has to be compatible with my wife's schedule so I want her to assign the customer to the time slot)
-3-	Reviews ( The customer that’s writing the review, the actual review, how many stars)
+As the client I want to send a message/request to the business owner asking for a consultation. (submit a form with the client information passed into the form. This should be stored into the db)
 
+As a business owner I want to be able to see the information about the person requesting a consultation from me. (read the form submitted to me)
 
-The relationships between models:
-Customer
-	Has_many  :appointments
-	Has_many :reviews
-End 
+As a client I want to leave a review about the quality of work and professionalism of the business owner. (create model for review and let client create a review) 
 
-Appointment
-	Belongs_to  :customer 
-End 
+As a client on this website I want to see the client who left a review and when they left a review so that I can more accurately judge the quality of the service being proposed. (display the review with the name associated with the review and the date that the review was submitted). 
 
-Reviews
-	Belongs_to :customer
-End 
+As a business owner I want to add photos so that my clients can see, more up to date, what I do. 
 
+As a client I want to be able to see pictures that show the difference between the before and after of the repair/style. 
 
 
 The different pages
-1-	About us/ What we do/before and after pictures
-2-	The different services that we offer + Request an appointment/consultation form
+1-	About us/ What we do/before and after pictures + the different services that we offer 
+
+2-	Request an appointment form
+
 3-	Contact us form for any questions (This should be in the footer)
+
 4-	There should be a Instagram link linking to my wife’s Instagram account (this should also be in the footer)
+
+5-	Gallery page with pictures of what we do. 
