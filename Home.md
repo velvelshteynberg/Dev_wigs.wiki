@@ -1,6 +1,8 @@
 Wig styling and repair website
 
+
 This is a website for my wife’s wig styling and repairing business. There are a bunch of repairs and styling options that my wife offers. 
+
 
 User stories
 
@@ -15,6 +17,7 @@ As a client on this website I want to see the client who left a review and when 
 As a business owner I want to add photos so that my clients can see, more up to date, what I do. 
 
 As a client I want to be able to see pictures that show the difference between the before and after of the repair/style. 
+
 
 
 The different pages
