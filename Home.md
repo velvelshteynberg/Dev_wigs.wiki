@@ -1,27 +1,51 @@
 Wig styling and repair website
 
+
 This is a website for my wife’s wig styling and repairing business. There are a bunch of repairs and styling options that my wife offers. 
 
+
+
 User stories
+
+
 As the client I want to send a message/request to the business owner asking for a consultation. (submit a form with the client information passed into the form. This should be stored into the db)
+
 As a business owner I want to be able to see the information about the person requesting a consultation from me. (read the form submitted to me)
+
 As a client I want to leave a review about the quality of work and professionalism of the business owner. (create model for review and let client create a review) 
+
 As a client on this website I want to see the client who left a review and when they left a review so that I can more accurately judge the quality of the service being proposed. (display the review with the name associated with the review and the date that the review was submitted). 
+
 As a business owner I want to add photos so that my clients can see, more up to date, what I do. 
+
 As a client I want to be able to see pictures that show the difference between the before and after of the repair/style. 
+
 As a business owner I want to be able to log in to the website as an admin. 
+
 As a business owner I want to be able to select the dates and times that I would like to make available appointments for. 
+
 As a business owner I want to send private messages to private client accounts. 
+
 As a client I would like to log into an account. 
+
 As a client I would like to be able to select the appointment date and time that I would like and see past appointment. 
+
 As a client I would like to receive private messages in my account that I log into. 
 
 
 
 
+
+
 The different pages
+
 1-	About us/ What we do/before and after pictures + the different services that we offer 
+
 2-	Request an appointment form
+
 3-	Contact us form for any questions (This should be in the footer)
+
 4-	There should be a Instagram link linking to my wife’s Instagram account (this should also be in the footer)
+
 5-	Gallery page with pictures of what we do. 
+
