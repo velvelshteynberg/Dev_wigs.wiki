@@ -21,3 +21,7 @@ The different pages
 3-	Contact us form for any questions (This should be in the footer)
 4-	There should be a Instagram link linking to my wife’s Instagram account (this should also be in the footer)
 5-	Gallery page with pictures of what we do. 
+
+Instructions given by sree: 
+1-Go to creately and draw your plans
+2-Go to projects and create a project: each user story should be a card. Very important for managers who are giving interviews. 
