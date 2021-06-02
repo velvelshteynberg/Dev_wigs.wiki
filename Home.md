@@ -25,3 +25,7 @@ The different pages
 Instructions given by sree: 
 1-Go to creately and draw your plans
 2-Go to projects and create a project: each user story should be a card. Very important for managers who are giving interviews. 
+
+
+
+https://balsamiq.cloud/sfc6k8k/pkai17f (main frames)
